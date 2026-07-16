@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fearless-bhaskara-76ad037152-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: fearless-bhaskara-76ad037152
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
